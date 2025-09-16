@@ -8,7 +8,7 @@ return {
     },
     build = 'make tiktoken', -- Only on MacOS or Linux
     opts = {
-      model = 'claude-3.7-sonnet',
+      model = 'claude-3.5-sonnet',
       window = {
         border = 'rounded',
         title = 'Zinaīds',
@@ -19,6 +19,7 @@ return {
     },
     keys = {
       { '<leader>ac', '<cmd>CopilotChat<cr>', desc = 'Open Copilot Chat' },
+      { '<leader>am', '<cmd>CopilotChatModels<cr>', desc = 'Choose Copilot Chat Model' },
     },
   },
 }
