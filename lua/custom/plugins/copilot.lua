@@ -5,12 +5,16 @@ return {
   config = function()
     require('copilot').setup {
       suggestion = {
+        enabled = true,
+        auto_trigger = false,
         keymap = {
-          accept = '<C-j>',
-          accept_word = "<C-k>",
-          dismiss = '<C-a>',
-          next = '<C-s>',
-          prev = false,
+          accept = '<M-l>',
+          accept_word = '<M-k>',
+          accept_line = false,
+          next = '<M-]>',
+          prev = '<M-[>',
+          dismiss = '<C-]>',
+          toggle_auto_trigger = false,
         },
       },
     }

@@ -48,9 +48,9 @@ vim.opt.showmode = false
 --  Schedule the setting after `UiEnter` because it can increase startup-time.
 --  Remove this option if you want your OS clipboard to remain independent.
 --  See `:help 'clipboard'`
--- vim.schedule(function()
--- vim.opt.clipboard = 'unnamedplus'
---end)
+vim.schedule(function()
+  vim.opt.clipboard = 'unnamedplus'
+end)
 
 -- Enable break indent
 vim.opt.breakindent = true
@@ -424,7 +424,7 @@ require('lazy').setup({
                 name = '@vue/typescript-plugin',
 
                 -- Location of the Vue language server module (path defined in step 1)
-                location = require('mason-registry').get_package('vue-language-server'):get_install_path() .. '/node_modules/@vue/language-server',
+                -- location = require('mason-registry').get_package('vue-language-server'):get_install_path() .. '/node_modules/@vue/language-server',
 
                 -- Specify the languages the plugin applies to (in this case, Vue files)
                 languages = { 'vue' },

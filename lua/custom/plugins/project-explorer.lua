@@ -21,5 +21,4 @@ return {
   keys = {
     { '<leader>fp', '<cmd>ProjectExplorer<cr>', desc = 'Project Explorer' },
   },
-  lazy = false,
 }

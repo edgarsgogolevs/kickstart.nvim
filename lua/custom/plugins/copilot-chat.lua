@@ -8,7 +8,7 @@ return {
     },
     build = 'make tiktoken', -- Only on MacOS or Linux
     opts = {
-      model = 'claude-3.7-sonnet',
+      model = 'gpt-5-mini',
       window = {
         border = 'rounded',
         title = 'Zinaīds',
